@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Computational & Applied Mathematics: reports, HPC implementations and simulations"
+type: software
+authors:
+  - family-names: "Sacasa Céspedes"
+    given-names: "Sebastián Alí"
+    email: "sebastian.sacasa@ucr.ac.cr"
+    affiliation: "Universidad de Costa Rica"
+    orcid: "https://orcid.org/0009-0008-9145-2016"
+repository-code: "https://github.com/ali-sacasa/Computational-Applied-Mathematics-and-Physics"
+abstract: "Technical reports on parallel DFT and inner products, RK4 stability and data pipelines; C++/MPI and Python implementations; phi^4 domain walls and rigid-body billiards simulations."
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-ND-4.0
+date-released: "2026-12-04"
+keywords:
+  - "numerical analysis"
+  - "high-performance computing"
+  - "MPI"
+  - "OpenMP"
+  - "simulation"
